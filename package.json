@@ -14,7 +14,8 @@
     "express": "^5.3.0",
     "lucide-react": "^0.460.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "tsx": "^4.23.15"
   },
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",
